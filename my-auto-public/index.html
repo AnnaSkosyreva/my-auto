@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Автосервис «Ремонт без сюрпризов» — диагностика, ремонт, шиномонтаж</title>
+  <meta name="description" content="Автосервис в Москве и МО: сначала показываем машину на подъёмнике, потом называем цену. Диагностика ходовой 800 ₽, замена масла 1500 ₽, тормозные колодки 1800 ₽. Гарантия 12 месяцев или 20 000 км.">
+  <meta name="keywords" content="автосервис, ремонт без сюрпризов, диагностика ходовой, замена масла, тормозные колодки, шиномонтаж, подъёмник, Москва">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#f1c857">
+  <link rel="canonical" href="https://example.ru/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Автосервис «Ремонт без сюрпризов»">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Автосервис «Ремонт без сюрпризов»">
+  <meta property="og:description" content="Сначала смотрим, потом называем цену. Платите только за ту работу, которую согласовали.">
+  <meta property="og:url" content="https://example.ru/">
+  <meta property="og:image" content="https://example.ru/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Автосервис «Ремонт без сюрпризов»">
+  <meta name="twitter:description" content="Диагностика, ремонт и шиномонтаж: сначала показываем машину на подъёмнике, потом называем цену.">
+  <meta name="twitter:image" content="https://example.ru/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://example.ru/#website",
+      "url": "https://example.ru/",
+      "name": "Автосервис «Ремонт без сюрпризов»",
+      "inLanguage": "ru-RU"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "@id": "https://example.ru/#organization",
+      "name": "Автосервис «Ремонт без сюрпризов»",
+      "description": "Диагностика и ремонт автомобилей: сначала осмотр на подъёмнике, потом согласованная цена.",
+      "url": "https://example.ru/",
+      "image": "https://example.ru/og-image.jpg",
+      "telephone": "+7 999 000-00-00",
+      "email": "hello@example.ru",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Улица и номер дома — заглушка",
+        "addressLocality": "Москва",
+        "addressRegion": "Московская область",
+        "addressCountry": "RU"
+      },
+      "areaServed": ["Москва", "Московская область"],
+      "priceRange": "₽₽",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Услуги автосервиса",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "price": "800",
+            "priceCurrency": "RUB",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Диагностика ходовой",
+              "description": "Подъёмник, проверка рычагов и сайлентблоков; если стук не нашли — диагностика бесплатно."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": "1500",
+            "priceCurrency": "RUB",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Замена масла",
+              "description": "Слив старого и заливка нового масла за 20 минут, без навязывания промывки."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": "1800",
+            "priceCurrency": "RUB",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Замена передних тормозных колодок",
+              "description": "Работа за 1800 рублей; диски и суппорты проверяем до начала ремонта."
+            }
+          }
+        ]
+      }
+    }
+  ]
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Пиктограммы: монохромные, как на референсе -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-eye" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M24 8C12.7 8 4.7 18.6 1.6 23.4a2.6 2.6 0 0 0 0 3.2C4.7 31.4 12.7 42 24 42s19.3-10.6 22.4-15.4a2.6 2.6 0 0 0 0-3.2C43.3 18.6 35.3 8 24 8Zm0 27.5c-8 0-14.4-7.4-17-11.5 2.6-4.1 9-11.5 17-11.5s14.4 7.4 17 11.5c-2.6 4.1-9 11.5-17 11.5Zm0-5.5a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/>
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M11 4h20l8 8v32H11a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Zm18 3v7h7l-7-7ZM16 20h16v3H16v-3Zm0 7h16v3H16v-3Zm0 7h10v3H16v-3Z"/>
+      <path fill="var(--yellow, #f1c857)" d="M29.6 36.8a2 2 0 0 1-1.4-.6l-2.8-2.8 2.1-2.1 1.7 1.7 5.2-5.2 2.1 2.1-6.6 6.6a2 2 0 0 1-1.3.3Z"/>
+    </symbol>
+    <symbol id="i-tag" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M25.2 4H42v16.8L20.4 42.4a4 4 0 0 1-5.7 0l-9.1-9.1a4 4 0 0 1 0-5.7L25.2 4Zm10.3 10.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/>
+      <path fill="var(--yellow, #f1c857)" d="m19.6 14.6-5 5 14.8 14.8 5-5-14.8-14.8Z"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M24 2 42 9v14c0 10.5-7.2 18.9-18 23C13.2 41.9 6 33.5 6 23V9L24 2Zm0 5.3L11 11.8V23c0 8.1 5.4 14.7 13 18.2 7.6-3.5 13-10.1 13-18.2V11.8L24 7.3Zm-1.8 24.9-7-7 2.9-2.9 4.1 4.1 9.7-9.7 2.9 2.9-12.6 12.6Z"/>
+    </symbol>
+    <symbol id="i-oil" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M22.8 3.4c.7-.8 1.9-.8 2.6 0 2.6 3.1 11.6 14.1 11.6 22.2A15 15 0 0 1 7 25.6C7 17.5 20.2 6.5 22.8 3.4Z"/>
+      <path fill="var(--yellow, #f1c857)" d="M16.5 27a7.5 7.5 0 0 0 7.5 7.5V42h-4v-7.8A7.5 7.5 0 0 1 16.5 27Z"/>
+    </symbol>
+    <symbol id="i-brake" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M24 2a22 22 0 1 0 0 44 22 22 0 0 0 0-44Zm0 6a16 16 0 1 1 0 32 16 16 0 0 1 0-32Zm0 5a11 11 0 1 0 0 22 11 11 0 0 0 0-22Zm0 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14Z"/>
+      <circle cx="24" cy="24" r="2.8" fill="var(--yellow, #f1c857)"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M20.5 3a17.5 17.5 0 1 0 10.8 31.3l9.7 9.7 3.5-3.5-9.7-9.7A17.5 17.5 0 0 0 20.5 3Zm0 6a11.5 11.5 0 1 1 0 23 11.5 11.5 0 0 1 0-23Z"/>
+      <path fill="var(--yellow, #f1c857)" d="m18 11.5 4.6-2.5 5 9.2-4.6 2.5-5-9.2Z"/>
+    </symbol>
+    <symbol id="i-tire" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M24 2a22 22 0 1 0 0 44 22 22 0 0 0 0-44Zm0 6a16 16 0 1 1 0 32 16 16 0 0 1 0-32Zm0 5a11 11 0 1 1 0 22 11 11 0 0 1 0-22Zm0 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/>
+      <path fill="var(--yellow, #f1c857)" d="M22.2 3h3.6v9h-3.6V3Zm22.2 22.2v3.6h-9v-3.6h9ZM22.2 36h3.6v9h-3.6v-9ZM3 25.2v-3.6h9v3.6H3Z"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 48 48">
+      <path fill="currentColor" fill-rule="evenodd" d="M24 2a22 22 0 1 0 0 44 22 22 0 0 0 0-44Zm4 8h-8v16l11.6 6.9 4-6.7L28 23.5V10Z"/>
+      <path fill="var(--yellow, #f1c857)" d="M21 6h6v6h-6V6Z"/>
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M27 2 8 27h13l-3 19 22-28H26l1-16Z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M13.7 3.5 20 12l-4.3 6.4c2.5 5.2 6.7 9.4 11.9 11.9L34 26l8.5 6.3-3.1 8.4c-1 2.7-4 4.1-6.8 3.4C18.2 40.4 7.6 29.8 3.9 15.4c-.7-2.8.7-5.8 3.4-6.8l6.4-5.1Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 48 48">
+      <path fill="currentColor" d="m18 8 16 16-16 16-4.2-4.2L25.6 24 13.8 12.2 18 8Z"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M38.3 10.3 28.8 19.8l-9.5-9.5-3.6 3.6 9.5 9.5-9.5 9.5 3.6 3.6 9.5-9.5 9.5 9.5 3.6-3.6-9.5-9.5 9.5-9.5-3.6-3.6Z"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M41.4 9.4 18.7 33.9 6.6 21.8l4.2-4.2 7.9 7.9 19-19 4 4Z"/>
+    </symbol>
+    <symbol id="i-car" viewBox="0 0 520 360">
+      <path fill="currentColor" d="M60 224 84 176c5-9 13-14 23-15l74-6 43-46c6-6 13-9 21-9h88c9 0 17 4 23 11l34 41 59 12c15 3 26 15 26 30v56c0 9-7 16-16 16H76c-9 0-16-7-16-16v-40Zm80-44-22 4-11 22h72l-31-26H140Zm91-28-28 30h84l-30-30h-26Zm117 0-30 30h57l-24-28-3-2Z" opacity=".95"/>
+      <circle cx="142" cy="276" r="42" fill="#f1c857"/>
+      <circle cx="142" cy="276" r="20" fill="#111"/>
+      <circle cx="386" cy="276" r="42" fill="#f1c857"/>
+      <circle cx="386" cy="276" r="20" fill="#111"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="На главную">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">АВТО<span>СЕРВИС</span><small>ремонт без сюрпризов</small></span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Главное меню">
+        <a href="#pains">Знакомо?</a>
+        <a href="#approach">Наш подход</a>
+        <a href="#services">Услуги и цены</a>
+        <a href="#contacts">Контакты</a>
+        <button class="btn btn--yellow btn--sm" type="button" data-book data-service="diagnostics">Записаться</button>
+      </nav>
+
+      <a class="header__phone" href="tel:+79990000000">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span>+7 999 000-00-00</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow reveal"><span class="eyebrow__dot"></span> Автосервис в Москве и МО</p>
+          <h1 class="hero__title reveal" id="hero-title">Ремонт без<br><em>сюрпризов</em></h1>
+          <p class="hero__lead reveal">Здесь не заставляют менять то, что ещё походит. Сначала смотрим, потом называем цену. Вы платите только за ту работу, которую согласовали.</p>
+          <div class="hero__actions reveal">
+            <button class="btn btn--yellow btn--lg" type="button" data-book data-service="diagnostics">
+              Записаться на диагностику
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <a class="btn btn--outline btn--lg" href="#services">Услуги и цены</a>
+          </div>
+          <div class="hero__facts reveal">
+            <div class="fact"><span class="fact__num">12</span><span class="fact__label">месяцев гарантии<br>или 20 000 км</span></div>
+            <div class="fact"><span class="fact__num">10</span><span class="fact__label">минут — время<br>ответа на заявку</span></div>
+            <div class="fact"><span class="fact__num">0</span><span class="fact__label">рублей за осмотр,<br>если стук не нашли</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="hero__card">
+            <div class="hero__stripes"></div>
+            <svg class="hero__car" viewBox="0 0 520 360"><use href="#i-car"></use></svg>
+            <div class="hero__lift hero__lift--left"></div>
+            <div class="hero__lift hero__lift--right"></div>
+            <div class="hero__lift-line"></div>
+          </div>
+          <div class="float-badge float-badge--top">
+            <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+            <span>Смотрим вместе<br><strong>с вами на подъёмнике</strong></span>
+          </div>
+          <div class="float-badge float-badge--bottom">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+            <span>Гарантия на ремонт<br><strong>12 мес. / 20 000 км</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tape" aria-hidden="true">
+      <div class="tape__track">
+        <span>Сначала смотрим</span><b>◆</b><span>Потом называем цену</span><b>◆</b><span>Только согласованные работы</span><b>◆</b><span>Чисто после работ</span><b>◆</b>
+        <span>Сначала смотрим</span><b>◆</b><span>Потом называем цену</span><b>◆</b><span>Только согласованные работы</span><b>◆</b><span>Чисто после работ</span><b>◆</b>
+      </div>
+    </div>
+
+    <!-- ЗНАКОМО? -->
+    <section class="section" id="pains" aria-labelledby="pains-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Знакомо?</p>
+          <h2 class="section__title" id="pains-title">Вам не надо ничего объяснять</h2>
+          <p class="section__lead">Мы сами так стояли в чужом сервисе и смотрели в мятый листок с непонятными цифрами.</p>
+        </div>
+        <div class="grid grid--4">
+          <article class="pain-card reveal">
+            <div class="pain-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg></div>
+            <p>Вам сказали «надо менять всё», а вы не поняли, зачем.</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg></div>
+            <p>Цена в конце оказалась вдвое выше той, что называли «на словах».</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></div>
+            <p>Машину отдали, а стук остался — или появился новый.</p>
+          </article>
+          <article class="pain-card reveal">
+            <div class="pain-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></div>
+            <p>Пришлось ехать на другом транспорте: «завтра» превратилось в три дня.</p>
+          </article>
+        </div>
+        <p class="section__note reveal">Мы собрали сервис, в котором этих четырёх вещей просто нет. Потому что сами ненавидим, когда так делают.</p>
+      </div>
+    </section>
+
+    <!-- ПОДХОД -->
+    <section class="section section--grey" id="approach" aria-labelledby="approach-title">
+      <div class="container approach">
+        <div class="approach__copy reveal">
+          <p class="kicker">Наше отличие</p>
+          <h2 class="section__title" id="approach-title">Мы показываем машину на подъёмнике, а не рассказываем о ней по телефону</h2>
+          <p class="section__lead">Перед любой работой вы стоите рядом с мастером и видите своими глазами: вот изношенная колодка, вот люфт в рычаге, вот подтекающий сальник.</p>
+          <div class="approach__tags">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> «Наблюдать» — не трогаем</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Меняем только согласованное</span>
+          </div>
+          <button class="btn btn--black" type="button" data-book data-service="diagnostics">
+            Приехать на осмотр
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+        <div class="approach__steps">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <div class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg></div>
+            <div><h3>Показываем</h3><p>Подъёмник, фонарь, ваши глаза. Никаких «поверьте на слово».</p></div>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">02</span>
+            <div class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg></div>
+            <div><h3>Фиксируем список</h3><p>Всё, что можно не менять сейчас, помечаем как «наблюдать».</p></div>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">03</span>
+            <div class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+            <div><h3>Называем цену</h3><p>Вы уезжаете с точным списком того, что реально требует ремонта, — а не с чеком на замену всего подряд.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Услуги и цены</p>
+          <h2 class="section__title" id="services-title">Чёткая цена до начала работ</h2>
+          <p class="section__lead">Стоимость за работу. Запчасти — ваши или наши по закупке, расходники по чеку.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-oil"></use></svg></div>
+              <span class="service-card__price">1 500 ₽</span>
+            </div>
+            <p class="service-card__tag">Свежая кровь за 20 минут</p>
+            <h3>Замена масла</h3>
+            <p>Сливаем старое, заливаем новое. Пока пьёте кофе, машина уже готова. Без навязывания «промывки двигателя», если она не нужна.</p>
+            <button class="btn btn--black btn--block" type="button" data-book data-service="oil">Записаться <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-brake"></use></svg></div>
+              <span class="service-card__price">1 800 ₽</span>
+            </div>
+            <p class="service-card__tag">Стоп-кран для нервозности</p>
+            <h3>Тормозные колодки</h3>
+            <p>Передние колодки меняем за 1 800 ₽ за работу. Проверяем диски и суппорты — если всё ок, не трогаем. Если надо менять — скажем до начала работ.</p>
+            <button class="btn btn--black btn--block" type="button" data-book data-service="repair">Записаться <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <div class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></div>
+              <span class="service-card__price">800 ₽</span>
+            </div>
+            <p class="service-card__tag">Не найду стук — не возьму денег</p>
+            <h3>Диагностика ходовой</h3>
+            <p>Подъёмник, проверка каждого рычага и сайлентблока. Если стук не подтвердился или вы решите чиниться не у нас — диагностика бесплатно. Список неисправностей — на бумаге, с ценами на запчасти.</p>
+            <button class="btn btn--black btn--block" type="button" data-book data-service="diagnostics">Записаться <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </article>
+        </div>
+
+        <div class="extra-service reveal">
+          <div class="extra-service__icon"><svg class="icon" aria-hidden="true"><use href="#i-tire"></use></svg></div>
+          <div>
+            <h3>Шиномонтаж — по записи</h3>
+            <p>Посмотрим состояние шин и дисков, а цену назовём до начала работ. Никаких сюрпризов в чеке.</p>
+          </div>
+          <button class="btn btn--yellow" type="button" data-book data-service="tires">Записаться на шиномонтаж <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" id="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner reveal">
+        <div>
+          <p class="kicker kicker--dark">Не гадайте, что там стучит</p>
+          <h2 class="cta__title" id="cta-title">Запишитесь на подъёмник сегодня</h2>
+          <p class="cta__lead">Осмотрю вашу машину и скажу точную цену ремонта. Без «нужно менять всё». Звоните или пишите в мессенджер, ответ — в течение 10 минут.</p>
+        </div>
+        <div class="cta__side">
+          <button class="btn btn--black btn--xl" type="button" data-book data-service="diagnostics">
+            Записаться на осмотр
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <a class="cta__phone" href="tel:+79990000000">+7 999 000-00-00</a>
+          <a class="cta__messenger" href="https://wa.me/79990000000" target="_blank" rel="noopener">Написать в мессенджер <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts__inner">
+        <div class="reveal">
+          <p class="kicker">Контакты</p>
+          <h2 class="section__title" id="contacts-title">Приезжайте — покажем</h2>
+        </div>
+        <div class="contacts__list reveal">
+          <a class="contact" href="tel:+79990000000">
+            <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+            <span><small>Телефон</small><strong>+7 999 000-00-00</strong></span>
+          </a>
+          <a class="contact" href="mailto:hello@example.ru">
+            <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg></span>
+            <span><small>Email</small><strong>hello@example.ru</strong></span>
+          </a>
+          <div class="contact">
+            <span class="contact__icon"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg></span>
+            <span><small>Адрес</small><strong>Москва и МО — уточните при записи</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Автосервис «Ремонт без сюрпризов»</span>
+      <span class="footer__note">Гарантия на ремонт — 12 месяцев или 20 000 км пробега, что наступит раньше.</span>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО ЗАПИСИ -->
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть окно">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+
+      <div class="modal__header">
+        <div>
+          <p class="kicker">Запись в автосервис</p>
+          <h2 class="modal__title" id="modal-title">Записаться на осмотр</h2>
+          <p class="modal__desc" id="modal-desc">Заполните форму ниже — мы свяжемся в течение 10 минут.</p>
+        </div>
+        <span class="modal__badge">Сначала посмотрим.<br>Потом назовём цену.</span>
+      </div>
+
+      <div class="modal__form">
+        <div class="modal__form-window" role="group" aria-label="Поля формы записи">
+          <script src="https://forms.yandex.ru/_static/embed.js"></script><iframe src="https://forms.yandex.ru/u/6aff1d8395add57859bb2aac?iframe=1" frameborder="0" name="ya-form-6aff1d8395add57859bb2aac" width="650" title="Форма записи в автосервис"></iframe>
+        </div>
+        <p class="modal__fallback">Если форма не загрузилась, <a href="https://forms.yandex.ru/u/6aff1d8395add57859bb2aac?iframe=1" target="_blank" rel="noopener noreferrer">откройте её в новой вкладке</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
